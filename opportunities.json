@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-02",
+  "verified": "2026-12-04",
   "tiers": {
     "1": "Clarksons itself",
     "2": "Shipbroking firm",
@@ -101,7 +101,7 @@
       "status": "rolling",
       "url": "https://www.lightshipchartering.com/career",
       "watch": "https://www.lightshipchartering.com/career",
-      "note": "Their 2026/2027 Academy round is closed, but they take unsolicited applications at applications@lightshipchartering.com."
+      "note": "Their 2026/2027 Academy and internship rounds are both closed, but they take unsolicited applications at applications@lightshipchartering.com (subject \"Unsolicited application\"). Academy trainees start each September."
     },
     {
       "id": "ifchor-igtp-2027",
@@ -358,7 +358,7 @@
       "url": "https://targetjobs.co.uk/jobs/commercial-graduate-programme-252337",
       "watch": "https://www.petroineos.com/careers/graduates",
       "watchKey": "\\bcommercial graduate programme\\b|\\b2027\\b",
-      "note": "Oil trading and refining joint venture of PetroChina and INEOS. Two-year graduate contract with at least four rotations, which can include Shipping, Trading Operations, Trading Analysis and Supply Optimisation. Any degree; CV of at most two pages and a one-page cover letter. Seen on Petroineos' TargetJobs listing because its own job list did not load; apply by 4 Jan 2027, and it may close earlier if they get enough applicants. Petroineos' careers site says it welcomes applications from people who already hold the right to work in the UK, so it will not get you a visa."
+      "note": "Oil trading and refining joint venture of PetroChina and INEOS. Two-year graduate contract with at least four rotations, which can include Shipping, Trading Operations, Trading Analysis and Supply Optimisation. Any degree; CV of at most two pages and a one-page cover letter. The 4 Jan 2027 deadline is now confirmed on Petroineos' own careers site (careers.petroineos.com) as well as TargetJobs; it may close earlier if they get enough applicants. Petroineos says it welcomes applications from people who already hold the right to work in the UK, so it will not get you a visa."
     },
     {
       "id": "clarksons-houston-trainee-broker",
@@ -499,25 +499,47 @@
     {
       "id": "vitol-london-2027",
       "company": "Vitol",
-      "role": "Early Careers 2027, London",
+      "role": "Early Careers 2027, Commercial stream (Commercial Analyst), London",
       "place": "London",
       "tier": 3,
       "start": "2027",
-      "status": "expected",
-      "opens": "2026-12-15",
-      "est": true,
+      "status": "open",
       "visa": "permit",
       "url": "https://www.vitol.com/vitol-early-careers",
       "watch": "https://www.vitol.com/vitol-early-careers",
       "watchKey": "\\bgraduate\\b|\\bintern(ship)?s?\\b|applications",
-      "note": "London early-careers roles at the world's largest independent oil trader, which runs one of the biggest tanker chartering desks. Applications are closed now and Vitol says to check back in winter, so the opening date is an estimate. For final-year students and recent graduates."
+      "note": "London early-careers roles at the world's largest independent oil trader, which runs one of the biggest tanker chartering desks. Applications are open now for final-year students and recent graduates with a bachelor's or master's; the Commercial stream wants a keen interest in commodity markets and strong numbers. Deadline 23:59 on 3 Jan 2027, then an online aptitude test and an assessment in the London office. Vitol's page does not mention visas; you would need a UK work visa (Skilled Worker), so ask them about sponsorship early.",
+      "deadline": "2027-01-03"
+    },
+    {
+      "id": "harren-kickstart-trainee",
+      "company": "Harren Group (SAL Heavy Lift)",
+      "role": "Traineeship, Maritime Kick-Start Programme (operations and chartering)",
+      "place": "Hamburg and Bremen, with one rotation at an international office",
+      "tier": 3,
+      "start": "Not stated (12-month full-time programme)",
+      "status": "rolling",
+      "visa": "free",
+      "url": "https://harren-group.jobs.personio.com/job/2366842?display=en",
+      "watch": "https://harren-group.jobs.personio.com/job/2366842?display=en",
+      "watchKey": "\\bkick-start\\b|\\btrainee(ship)?\\b",
+      "note": "Heavy-lift and project cargo owner and operator. Twelve-month rotational traineeship, mostly in Hamburg, across departments such as Operations and Chartering. Asks for a degree in Business Administration, International Management or Economics (ideally with a maritime, shipping or logistics angle) and confident English; German is not mentioned in the ad. No deadline or start date shown, so it looks like rolling recruitment; apply in good time if you want a start after graduation. No work permit needed in Germany."
+    },
+    {
+      "id": "bp-sts-graduate-2027",
+      "company": "bp",
+      "role": "Supply, Trading & Shipping Graduate Programme 2027",
+      "place": "Location by business need (London and other bp trading hubs)",
+      "tier": 3,
+      "start": "6 September 2027",
+      "status": "rolling",
+      "url": "https://www.brightnetwork.co.uk/graduate-jobs/bp/supply-trading-shipping-graduate-programme-2027",
+      "watch": "https://www.brightnetwork.co.uk/graduate-jobs/bp/supply-trading-shipping-graduate-programme-2027",
+      "watchKey": "\\bgraduate\\b|\\brolling\\b|\\bclosed\\b",
+      "note": "bp's trading arm, which also runs a large chartering and shipping desk. Two or three rotations, starting 6 Sep 2027. Seen on bp's own Bright Network listing (bp's careers site could not be opened): applications opened 14 October and are reviewed on a rolling basis, so roles can fill early; apply soon. You may apply to only one bp early-careers opportunity worldwide per academic year, and assessment days are in person. Location is set by business need; a UK, US or Singapore placement would need a work visa, which the listing does not mention."
     }
   ],
   "log": [
-    {
-      "date": "2026-10-19",
-      "summary": "Scope widened to every country, including London, Singapore, Hong Kong, Dubai and the US; visa needs are now shown on each entry instead of being a reason to leave it out. Added Clarksons Trainee Broker Houston (open, crude desk), Clarksons London Broking Summer Internship 2027 (UK work rights needed, no sponsorship), Braemar Trainee Broker Programme 2027 (London, last round 18 Mar to 19 Apr), Gibson Trainee Broker Scheme, Pacific Basin Graduate Trainee 2027 (Hong Kong), bp Supply, Trading & Shipping graduate and internship 2027 (UK), Oldendorff Operations Trainee 2027 (Hamburg, open), Advanced Chartering Program 2027 and Research Trainee (Singapore, open), and Vitol London early careers. Updated locations for the Clarksons trainee programme, Howe Robinson, Fearnleys, SSY and Cargill. Checked and left out: Clarksons Singapore LNG trainee (3 years' experience), Hong Kong S&P trainee (filled), Tokyo analyst (native Japanese), Clarksons Securities Oslo summer 2027 (closed), Trafigura 2027 graduate (closed), BW Future Leaders (Singapore graduates), Oldendorff Singapore operations (Singapore citizens and PR only), Maritime Trainee 2027 (needs a master's), Maersk UK graduate (logistics, no sponsorship), McQuilling (5 years' experience)."
-    },
     {
       "date": "2026-10-21",
       "summary": "Re-checked Clarksons' full worldwide job board (26 postings), the trainee programme, London and Oslo internship pages, MB Shipbrokers, Wilhelmsen (Workday, deadline 25 Oct confirmed), Golar (8 Nov confirmed), Centalion (open, no closing date), Western Bulk (no 2026 round posted yet), Oldendorff, bp, Braemar, SSY, BRS, Lightship, Howe Robinson, Gibson, Vitol, Trafigura, Klaveness, Norden, finn.no, NHHS, Indeed SG and CH. Changes: bp's own page now gives an application window of 12-30 November 2026; Norden's career page says trainee recruitment starts in December, so its opening estimate moved from 15 Feb to 1 Dec. Six unsuitable Clarksons postings added to ignore (experience or Japanese/Dutch required). Left out: Norden 9-month intern (CBS shipping students only), Klaveness Sea Going summer (engineering), Norwest chartering Bergen (experienced, Norwegian), DNV Maritime Advisory trainee (master's, closed), Trafigura China graduate (Mandarin market). Lead not verified: Indeed SG shows a Clarksons Singapore Trainee Shipbroker (Dry Cargo, Handymax) that is not on Clarksons' own board, so probably old. The Clarksons search pages with filters could not be opened this run; the full job list was read instead. GitHub push succeeded."
@@ -593,6 +615,10 @@
     {
       "date": "2026-12-02",
       "summary": "Checked Clarksons' job board (View All Jobs and search pages: 35 postings, newest 25 read; the trainee, intern, graduate, junior and student searches could not be opened this run): no new entry-level broking, research or analyst roles. New since last run are only Data Administration Apprentice (Great Yarmouth), Accounts Assistant (Athens) and HR Business Partner (Houston), all non-broking and already filtered by the widget. Houston Trainee Broker posting still opens (Series 3 and 30 licences earned on the job), Monaco posting not re-checked. Global Trainee Broker Programme page still says only 'Applications for our 2026 intake are now closed'; London summer internship closed (UK right to work, no sponsorship); Oslo summer internship 2027 closed. NEW: Petroineos Commercial Graduate Programme, London (oil trading; rotations include Shipping), deadline 4 Jan 2027 per its TargetJobs listing; Petroineos' own job list did not load; careers site says it welcomes applicants with UK right to work (added as nosponsor, tier 4). Still not open: Ifchor Galbraiths IGTP (careers page shows only 2026 round), SSY (Sept 2026 enrolment closed), Braemar (2026 page only), Gibson (next intake info soon), Lightship Academy 2026/2027 closed, Norden (no shipping trainee on open positions), Oldendorff Advanced Chartering (closed for 2026), Vitol (closed, check back in winter), Trafigura Commercial Programme (Sept 2027 intake closed), Stena Bulk (no open positions), Western Bulk (only Oct 2025 trainee ad), Petroineos' own graduates page (2026 closed). Out of scope: Glencore Marine Assurance & Shipping Operations 2027 placement (nautical science, closes 7 Dec), MB Shipbrokers internship (CBS IST students, closed 26 Nov), Maritime Trainee Group 20 and VARD/OSM Thome/Odfjell trainee ads (master's or technical, expired), LDC Freight Commercial Track Singapore (expired), Norden chartering manager/lead (experience), EPS Chartering Manager London (7+ years), Hagland Aberdeen trainee (2026 start, no sponsorship). Leads not verified: Fearnleys Tankers (Singapore) 'Ship Broker (Tankers, Junior)', SGD 100-125k, apply to joinus@fearnleys.sg, seen only on jobleads.com (JobStreet ad 88936541 could not be opened); BW Group Future Leaders Programme 2027 (Singapore, commercial track, page says applications open November 2026 but 'open to graduates in Singapore', eligibility for foreign graduates unclear); bp ST&S 2027 graduate programme (Bright Network, status unclear); Cargill Ocean Transportation Academy 2027 (only 2026 postings found). Could not open Clarksons search and job pages by direct link, Pacific Basin, Centalion, TORM, Ultrabulk, Cargill search, MB job list, Fearnleys, Grieg, BRS and LDC pages, so those items are unchanged. validate.mjs passes. tests/run.mjs: 68 of 69 pass; the one failure is the same stale date fixture as earlier runs (a 7 Nov 2026 date now in the past), not the data. GitHub push succeeded."
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Checked Clarksons' View All Jobs list (34 postings, newest 25 read; direct search pages could not be opened): no new entry-level broking, research or analyst roles. New since last run are only On-site Paramedic (Warrington) and Customs Operations Lead (Belfast), non-broking. Houston Trainee Broker still live; Hong Kong S&P trainee and London Trainee Broker pages say filled. Global Trainee Broker Programme page still says only 'Applications for our 2026 intake are now closed'; London summer internship closed; Oslo summer internship 2027 closed. OPENED: Vitol Early Careers London, Commercial stream, deadline 3 Jan 2027 (item now open). NEW: bp Supply, Trading & Shipping Graduate Programme 2027 (start 6 Sep 2027, rolling, from bp's Bright Network listing); Harren Group (SAL Heavy Lift) Maritime Kick-Start traineeship, Hamburg/Bremen, operations and chartering rotations, rolling (Personio ad). Petroineos 4 Jan deadline now confirmed on its own careers site. Oldendorff Operations 2027 and Research Trainee still open; Advanced Chartering still closed. Lightship Academy and internship 2026/27 closed (open application still accepted). Still not open: Ifchor Galbraiths (only 2026 round), SSY, Braemar ('next application round will open in 2027'), Gibson ('next intake info soon'; Gibson Singapore junior chemicals ad closed), Pacific Basin ('2027 update by end of year'), Norden Copenhagen trainee, Stena Bulk, Western Bulk, Cargill OT Academy, LDC, Steem1960 (no 2027 ad yet), MB Copenhagen trainee, BRS. Out of scope or closed: TORM Shipping Interns/Graduates 2027 (deadline 15 Nov passed), Norden Shipping Intern (CBS IST students only), MB Shipbrokers internship (CBS IST, closed 26 Nov), Trafigura Commercial Programme Sept 2027 (closed), Glencore Commercial Graduate Baar and London (closed), Glencore Marine Assurance placement (nautical), Maersk Tankers Treasury student assistant (not chartering), Arrow Asia trainee broker Singapore (Mandarin required), Bunge Junior Charterer Geneva (closed), Peak CSL Bergen internship (expired). Leads not verified: Fearnleys Tankers Singapore 'Ship Broker (Tankers, Junior)' still only on jobleads.com; BBC Chartering practical-training semesters in Leer (job descriptions in PDFs not opened, German may be needed); Poten & Partners trainee broker London (undated, third-party site); CSO Shipbrokers London/Aberdeen shipbroker; BW Group Future Leaders 2027 (Singapore graduates, date TBC); Monjasa trainee programme (no current intake shown). Could not open Jobindex, JobStreet, Indeed SG, LinkedIn, Norden open positions, Centalion and Monaco posting, so those items are unchanged."
     }
   ],
   "ignore": [
