@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-30",
+  "verified": "2027-01-01",
   "tiers": {
     "1": "Clarksons itself",
     "2": "Shipbroking firm",
@@ -25,7 +25,7 @@
         "https://careers.clarksons.com/search/?q=trainee"
       ],
       "watchKey": "trainee broker programme|global trainee broker|\\b2027 intake\\b",
-      "note": "The flagship route to becoming a Clarksons broker. On 28 December the programme page still said only that the 2026 intake is closed; Clarksons posted an Early Careers Specialist role in London on 2 November to run this programme, so the 2027 round may be a little later than usual. Last round, London closed 16 Feb 2026 and other offices stayed open longer. Recent cohorts sat in Oslo, London, Singapore, Dubai, Hamburg, Tokyo, Shanghai, New York and Connecticut, so you can apply to any of them; offices outside the EEA need a work visa, so ask about sponsorship for those. Opening date is an estimate, set early on purpose so you keep checking."
+      "note": "The flagship route to becoming a Clarksons broker. On 31 December the programme page still said only that the 2026 intake is closed; Clarksons posted an Early Careers Specialist role in London on 2 November to run this programme, so the 2027 round may be a little later than usual. Last round, London closed 16 Feb 2026 and other offices stayed open longer. Recent cohorts sat in Oslo, London, Singapore, Dubai, Hamburg, Tokyo, Shanghai, New York and Connecticut, so you can apply to any of them; offices outside the EEA need a work visa, so ask about sponsorship for those. Opening date is an estimate, set early on purpose so you keep checking."
     },
     {
       "id": "clarksons-monaco-office",
@@ -413,14 +413,13 @@
       "place": "Hong Kong, London, Singapore, Dubai, Stamford or Rio",
       "tier": 3,
       "start": "September 2027",
-      "status": "expected",
-      "opens": "2026-12-15",
-      "est": true,
+      "status": "open",
+      "opens": "2026-12-01",
       "visa": "permit",
       "url": "https://www.pacificbasin.com/en/careers/graduates.php",
       "watch": "https://www.pacificbasin.com/en/careers/graduates.php",
       "watchKey": "\\bgraduate\\b|\\b2027\\b",
-      "note": "Two-year rotation through commercial operations, chartering, bunkers and claims at one of the largest dry bulk owners. Not yet on Pacific Basin's own site: on 27 Dec its graduates page still said 2027 details would come by the end of the year. But a UK job aggregator (huntukvisasponsors.com) listed a 'Commercial Graduate Trainee 2027' ad on 24 Dec with a deadline of 6pm Hong Kong time on 28 February 2027, a September 2027 start and a choice of one office among Hong Kong, London, Singapore, Dubai, Stamford and Rio. Treat that deadline as unconfirmed until Pacific Basin posts it. Last time you applied by email to recruiting@pacificbasin.com naming the position and location. Every one of these offices needs an employer-backed work visa; Pacific Basin holds a UK sponsor licence, but ask whether it would sponsor a trainee.",
+      "note": "Two-year rotation through commercial operations, chartering, bunkers and claims at one of the largest dry bulk owners. Applications are open now: on 31 Dec Pacific Basin's own graduates page said 'Applications for our 2027 global intake open in December 2026 and close in February 2027' and lists one application link per office (Hong Kong, London, Singapore, Dubai, Stamford, Rio). Apply to only ONE location. The exact closing time, 6pm Hong Kong time on 28 February 2027, appears only in a copy of the ad on an aggregator (huntukvisasponsors.com), so treat the date as approximate and apply well before. The page asks for a recent university degree. Every one of these offices needs an employer-backed work visa; Pacific Basin holds a UK sponsor licence, but ask whether it would sponsor a trainee.",
       "deadline": "2027-02-28",
       "deadlineEst": true
     },
@@ -439,7 +438,7 @@
         "https://oldendorff.com/traineeships/other-trainee-programs"
       ],
       "watchKey": "operations trainee|\\b2027\\b",
-      "note": "Oldendorff's two-year operations traineeship in Hamburg and Lübeck. On 30 December the Germany programme page said applications are currently closed and to check back in 2027, so the status moved from rolling to expected; the opening date of 1 January 2027 is an estimate based only on that wording. The working language is English and you need a completed or nearly completed degree. Operations at one of the largest dry bulk operators works side by side with the chartering desk. Oldendorff's German-language requirement applies to its apprenticeship, not this programme. No work permit needed in Germany.",
+      "note": "Oldendorff's two-year operations traineeship in Hamburg and Lübeck. On 31 December the Germany programme page still said applications are currently closed and to check back in 2027 (the 'Applications open' label on the traineeships overview refers to the Singapore operations programme, which is for Singapore citizens and PR only), so the status moved from rolling to expected; the opening date of 1 January 2027 is an estimate based only on that wording. The working language is English and you need a completed or nearly completed degree. Operations at one of the largest dry bulk operators works side by side with the chartering desk. Oldendorff's German-language requirement applies to its apprenticeship, not this programme. No work permit needed in Germany.",
       "opens": "2027-01-01",
       "est": true
     },
@@ -506,10 +505,6 @@
     }
   ],
   "log": [
-    {
-      "date": "2026-11-16",
-      "summary": "Checked Clarksons' worldwide job board (View All Jobs, 38 postings, newest 25 read): new since last run are only non-broking roles (warehouse operator IJmuiden, customs declarant Den Helder, agency operators Immingham and Southampton, General Manager and Account Manager Warrington, End User Support Analyst London); Houston Trainee Broker (11 Nov) and the Monaco office posting are still live; every other entry-level posting is already tracked or ignored. The filtered searches (?q=trainee and the date-sorted view) could not be opened this run (link permission). Global Trainee Broker Programme page still says only that the 2026 intake is closed (opening estimate moved to 23 Nov); Oslo summer internship 2027 is closed. Still not open: Ifchor Galbraiths (only 2026 programme shown, estimate moved to 1 Dec), Cargill Ocean Transportation Academy (no 2027 postings, estimate moved to 1 Dec), Braemar (next round opens in 2027), Pacific Basin (2027 update by year end), SSY trainee scheme (only September 2026 round), Gibson (next intake info soon; only live job is Data Researcher Athens), Oldendorff Advanced Chartering (closed for 2026), Steem1960 (only the expired 2026 finn ad), Western Bulk (no trainee round on the careers page), Norden (only tech roles open), Stena Bulk shipping trainee ad inactive. Howe Robinson Trainee Shipbroker still on Indeed (reference TR20). Out of scope: M3 Marine Trainee Offshore Shipbroker Singapore (Singapore citizens and PR only, Dec 2024 ad), Fearnley Offshore Supply Shipbroker Chartering Oslo (expired), LDC Freight Commercial Track Singapore (expired), NBAS Clarksons Platou trainee (2022, filled). bp Supply, Trading & Shipping 2027 remains closed. Could not open MB Shipbrokers' job board, Fearnleys careers, Ultrabulk, Centalion and the Peak CSL finn ad this run (link permission), so those items are unchanged. No items added or removed. validate.mjs passes. tests/run.mjs: 68 of 69 pass; the one failure is the same stale test fixture as the last runs (fixed date 07.11.2026 in tests/run.mjs line 57), not the data. GitHub push succeeded."
-    },
     {
       "date": "2026-11-18",
       "summary": "Checked Clarksons' worldwide job board (View All Jobs, 26 postings): no new entry-level broking, research or analyst roles; Houston Trainee Broker and the Monaco office posting still live, all other entry-level postings already tracked or ignored; London Trainee Broker (1275822101) shows filled. The filtered searches (?q=trainee etc.) and the careers home page could not be opened this run (link permission). Global Trainee Broker Programme page still only says the 2026 intake is closed; London broking summer internship closed (UK right to work required, no sponsorship); Oslo summer internship 2027 (16 June to 11 August 2027) closed. Still not open: Braemar (next round opens in 2027), Pacific Basin (2027 update by year end), SSY trainee scheme (no entry-level vacancies), Gibson (next intake info soon; only live job Data Researcher Athens; Junior/Trainee Shipbroker Chemicals Singapore no longer accepting candidates), Lightship Academy 2026/2027 closed, Vitol early careers closed (check back in winter), Western Bulk (no trainee round; last year's ran 15 Oct to 7 Nov 2025), Norden (only tech roles), Stena Bulk shipping trainee ad inactive, BW Future Leaders 2027 opens November TBC (Singapore graduates only, so not added). Howe Robinson Trainee Shipbroker (TR20) still live. Out of scope: MB Shipbrokers Internship Copenhagen (deadline 26 Nov 2026, only for CBS BSc International Shipping & Trade students), Glencore Marine Assurance & Shipping Operations placement London (nautical science and seagoing experience, UK right to work), Arrow Trainee Ship Broker Panamax (Mandarin required), Maritime Trainee 2027 (master's level, closed). Lead not verified: Harren Group Traineeship Maritime Chartering Hamburg (page could not be opened). Could not open Ifchor Galbraiths careers, Oldendorff chartering, Cargill job search, LDC and Centalion pages this run (link permission), so those items are unchanged. No items added or removed. validate.mjs passes. tests/run.mjs: 68 of 69 pass; the one failure is the same stale test fixture as earlier runs (fixed date in tests/run.mjs), not the data. GitHub push succeeded."
@@ -585,6 +580,10 @@
     {
       "date": "2026-12-30",
       "summary": "One item changed: Oldendorff Operations Trainee Program (Germany) moved from rolling to expected (est. opening 1 Jan 2027), because its own page now says applications are closed and to check back in 2027. Clarksons: View-All-Jobs board and q= searches could only be read as an October copy, so new Clarksons postings could not be confirmed or ruled out this run; Houston Trainee Broker (1426816233) still shows Apply now. GTBP page still says only that the 2026 intake is closed; London Broking Summer Internship closed (UK right to work, no sponsorship); Oslo Summer Internship 2027 closed (NHHS deadline was 2 Oct 2026). Trackr lists the 2027 London Broking Summer Internship as not open yet, last opened 26 Jan 2026. Vitol London deadline 23:59 on 3 Jan 2027 reconfirmed. MB Singapore trainee still deadline 31 Jan 2027 (valid Singapore permit required). Still not open: Pacific Basin (2027 updates promised by year end; 28 Feb deadline only on aggregators), Ifchor Galbraiths (page shows 2026 only), SSY (Sept 2026 closed), Steem1960 (finn.no ad is the 2026 round), Gibson (next intake soon), Braemar (next round in 2027), Lightship Academy 2026/27 closed, Oldendorff Advanced Chartering closed, Stena Bulk ad inactive, Cargill OT Academy no 2027 postings. Oldendorff Research Trainee 2026/2027 still open, rolling. Norden open-positions page lists Shipping Trainee Annapolis, Copenhagen, Dubai and Singapore but no ad could be opened; item stays expected. Out of scope: MB Shipbrokers and Norden CBS internships (BSc International Shipping & Trade students only), TORM interns/trainees (deadline 15 Nov passed), Fred. Olsen Windcarrier and Höegh Autoliners maritime trainees (engineering or master's), LDC Freight Commercial Track Singapore (expired). Leads not verified: Clarksons Trainee Broker (Carbon Derivatives Desk), London, seen only on jobleads.com and studysmarter (no date, not found on Clarksons' board); Harren chartering traineeship page could not be opened; Kick-Start ad has no closed notice. validate.mjs passes. tests/run.mjs: the same 2 stale date fixture failures as earlier runs, not the data. GitHub push succeeded."
+    },
+    {
+      "date": "2027-01-01",
+      "summary": "One item changed: Pacific Basin Graduate Trainee Programme 2027 moved from expected to open. Its own graduates page now says applications for the 2027 global intake open in December 2026 and close in February 2027, with an application link per office; the 28 Feb 2027 date (6pm HK time) is still only on an aggregator, so it stays marked as an estimate. One ignore entry added: Gibson Junior/Trainee Shipbroker (Chemicals), Singapore, on Gibson's breezy board (fluent Mandarin required). Clarksons: the View-All-Jobs board could again only be read as an October copy and the Graduates page is blocked by robots, so new Clarksons postings could not be confirmed or ruled out; a freehire copy of the Houston Trainee Broker was posted 28 Nov 2026. GTBP page (31 Dec copy) still says only that the 2026 intake is closed; London Broking Summer Internship closed (no sponsorship), Trackr expects the 2027 round around January; Oslo Summer Internship 2027 closed 2 Oct 2026. Vitol London deadline 23:59 on 3 Jan 2027 reconfirmed. Still not open: Ifchor Galbraiths (page shows only the 2026 round), SSY (Sept 2026 closed), Steem1960 (finn.no ad is the 2026 round), Gibson (next intake soon), Braemar (next round in 2027), Oldendorff Advanced Chartering and Operations Germany (closed), Stena Bulk ad inactive, MB jobbank list shows only the Singapore and Beijing trainee ads. Norden open-positions page still lists Shipping Trainee Annapolis, Copenhagen, Dubai, Singapore with no openable ad; last year's ad was posted 29 Jan, so the item stays expected. Out of scope: Oldendorff Singapore Operations Trainee 2027 (Singapore citizens and PR only, deadline 28 Feb 2027), Glencore Marine Assurance & Shipping Operations placement London (nautical science and sea time), DFDS Graduate Programme 2027 (master's, closed 30 Nov), Maersk UK Graduate Programme 2027 (closed, no sponsorship), MB Shipbrokers CBS internship (IST students only, closed 26 Nov), Klaveness Senior Chartering Manager Singapore (10 years). Leads not verified: Harren Group 'Traineeship Maritime Chartering' Hamburg page (redirects to harren-group.com, could not be opened); JobStreet and Indeed Singapore trainee shipbroker listings could not be opened. validate.mjs passes. tests/run.mjs: the same 2 stale date fixture failures as earlier runs, not the data. GitHub push succeeded."
     }
   ],
   "ignore": [
@@ -667,6 +666,10 @@
     {
       "match": "1452503733",
       "why": "Clarksons Learning & Development Specialist, London: HR training role, experience delivering training required; not broking"
+    },
+    {
+      "match": "848d3841a68701",
+      "why": "Gibson Junior/Trainee Shipbroker (Specialised Products, Chemicals), Singapore: fluent Mandarin required"
     }
   ]
 }
